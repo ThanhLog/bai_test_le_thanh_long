@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS Components -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/topbar.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/card.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/icon.css">
+
+  <title>Bài Test Lê Thành Long</title>
+</head>
+
+<body>
+  <!-- Header -->
+  <div id="header-container"></div>
+
+  <!-- Banner -->
+  <div style="width: 100%; height: 800px; display: flex; ">
+    <div
+      style="flex: 1; padding: 0px 0 0 70px ; display: inline-flex;flex-direction: column;align-items: flex-end;justify-content: center;">
+      <div style="width: 100%; height: fit-content; position: relative;background: red">
+        <p
+          style="font-family: Poppins;font-weight: 700;font-style: Bold;font-size: 64px;line-height: 74px; letter-spacing: -1.5%;">
+          Find the best Real Estate on your country .</p>
+        <div style="position: absolute; bottom: -50px; right: 20px;">
+          <i data-icon="./images/icons/line.svg"></i>
+        </div>
+      </div>
+      <p>With over 1 million homes for sale available on the website, Renting can match you with a house.</p>
+      <button style="display: flex; gap: 10px;">
+        <p>Start membership</p>
+        <i data-icon="./images/icons/arrow_right.svg"></i>
+      </button>
+    </div>
+    <div style="flex: 1; position: relative;">
+      <div style=" width: 100%; height: 75%;  background: #C4C4C4;"></div>
+      <div style="position: absolute; width: 100%; height: 75%; top: 0;">
+        <div
+          style="position: absolute; background: #FF5A3C; bottom: 0; right: 0; display: flex; align-items: center; gap: 10px; padding: 10px 20px; color: #fff; font-size: 14px; border-radius: 10px 0 0 0;">
+          <p>How it works</p>
+          <i data-icon="./images/icons/play.svg"></i>
+        </div>
+      </div>
+      <div style="position: absolute; width: 100%; height: 75%; top: 0;">
+
+        <div
+          style="position: absolute; bottom: -40px; left: -50px; padding: 20px; background: #fff; width: 240px; border-radius: 20px; box-shadow: 10px 14px 59px 0px #00005C12;">
+          <i data-icon="./images/icons/increase_1.svg"></i>
+          <p style=" padding-top: 10px; font-size: 26px; font-weight: 600;">$7454.21</p>
+          <p style="color: #9EABB2;">Revenue</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- App root — cards & footer render vào đây -->
+  <div id="app"></div>
+
+
+  <!-- JS Components (định nghĩa hàm, chưa render) -->
+  <script src="js/components/header.js"></script>
+
+  <!-- Render header NGAY trước khi icon-loader quét -->
+  <script>
+    (function () {
+      var container = document.getElementById('header-container');
+      if (!container) return;
+
+      container.innerHTML = createHeader({
+        // --- Topbar ---
+        email: 'Info@webmail.com',
+        address: '547 ns tower St. anglo City, USA',
+        socialIcons: [
+          { id: 'facebook-icon', src: './images/icons/facebook.svg' },
+          { id: 'twitter-icon', src: './images/icons/twitter.svg' },
+          { id: 'instagram-icon', src: './images/icons/instagram.svg' },
+          { id: 'youtube-icon', src: './images/icons/youtube.svg' },
+          { id: 'pinterest-icon', src: './images/icons/pinterest.svg' },
+        ],
+
+        // --- Navbar ---
+        logoSrc: './images/logo.png',
+        navItems: [
+          { id: 'Home', label: 'Home' },
+          { id: 'About', label: 'About' },
+          { id: 'Feature', label: 'Feature' },
+          { id: 'Market', label: 'Market' },
+          { id: 'Services', label: 'Services' },
+          { id: 'Contact', label: 'Contact' },
+        ],
+        activeItem: 'Home',
+        loginText: 'Log In',
+        signupText: 'Sign Up',
+      });
+    })();
+  </script>
+
+  <!-- JS Utils (quét & load SVG icon) -->
+  <script src="js/utils/icon-loader.js"></script>
+
+  <!-- Entry point: render cards + footer vào #app -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>

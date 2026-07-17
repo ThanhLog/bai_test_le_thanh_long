@@ -1,0 +1,16 @@
+i.icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+
+svg.icon {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+svg.icon#mail-icon, svg.icon#location-icon,svg.icon#twitter-icon  {
+  color: #FF5A3C;
+}
