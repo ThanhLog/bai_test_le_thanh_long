@@ -1,9 +1,4 @@
-
 (function () {
-  /**
-   * @param {HTMLElement} el - Element đích
-   * @param {string} iconPath - Đường dẫn file SVG
-   */
   async function loadIcon(el, iconPath) {
     try {
       const res = await fetch(iconPath);

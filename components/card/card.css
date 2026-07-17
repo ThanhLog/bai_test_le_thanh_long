@@ -1,0 +1,140 @@
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.card {
+  position: relative;
+}
+
+.card__background {
+  width: 100%;
+  aspect-ratio: calc(3 / 4);
+  background: #c4c4c4;
+}
+
+.card__body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 20px 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: fit-content;
+  width: 90%;
+  background: white;
+}
+.card__title {
+  color: #071c1f;
+  font-family: Nunito;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.card__desc {
+  margin-top: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #8c8c8c;
+}
+
+.card__footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card__price {
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.card__button{
+  border: none;
+  padding: 10px 30px;
+  background: #c4c4c4;
+}
+
+.card__button:hover {
+  background: #ff5a3c;
+}
+
+.card__button svg {
+  width: 24px;
+  height: 24px;
+  color: #242424;
+  transform: translateX(0);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+              color 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card__button:hover svg {
+  color: white;
+  transform: translateX(10px);
+}
+
+@media (max-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .card__title {
+    font-size: 16px;
+  }
+
+  .card__desc {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card__body {
+    padding: 14px 0 0 14px;
+  }
+
+  .card__title {
+    font-size: 15px;
+  }
+
+  .card__desc {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  .card__price {
+    font-size: 16px;
+  }
+
+  .card__button {
+    padding: 8px 20px;
+  }
+
+  .card__button svg {
+    width: 20px;
+    height: 20px;
+  }
+}

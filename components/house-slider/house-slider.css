@@ -1,0 +1,148 @@
+.house-slider {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.house-slider__thumbs {
+  display: flex;
+  align-items: end;
+  color: white;
+}
+
+.house-slider__thumb {
+  padding: 5px;
+  background: #C4C4C4;
+  transition: transform 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.house-slider__thumb:hover {
+  transform: translateY(-4px);
+  background: #FF5A3C;
+}
+
+.house-slider__thumb--lg {
+  width: 115px;
+  height: 80px;
+}
+
+.house-slider__thumb--sm {
+  width: 90px;
+  height: 60px;
+}
+
+.house-slider__thumb-text {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 100%;
+  letter-spacing: -1%;
+}
+
+.house-slider__progress {
+  width: 100px;
+  border: 2px solid #EBEBEB;
+  border-radius: 100px;
+}
+
+.house-slider__progress-fill {
+  width: 30px;
+  border: 2px solid #071C1F;
+  border-radius: 100px;
+}
+
+.house-slider__counter {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+}
+
+.house-slider__counter--active {
+  font-family: Poppins, sans-serif;
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+  letter-spacing: -1%;
+}
+
+.house-slider__counter--inactive {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: -1%;
+  color: #627193;
+}
+
+@media (max-width: 1024px) {
+  .house-slider {
+    padding: 0 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .house-slider {
+    display: none;
+  }
+
+  .house-slider__thumb--lg {
+    width: 90px;
+    height: 64px;
+  }
+
+  .house-slider__thumb--sm {
+    width: 70px;
+    height: 48px;
+  }
+
+  .house-slider__progress {
+    width: 60px;
+  }
+
+  .house-slider__counter--active {
+    font-size: 20px;
+  }
+
+  .house-slider__counter--inactive {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .house-slider {
+    padding: 10px 12px;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .house-slider__thumb--lg {
+    width: 64px;
+    height: 48px;
+  }
+
+  .house-slider__thumb--sm {
+    width: 50px;
+    height: 36px;
+  }
+
+  .house-slider__thumb-text {
+    font-size: 8px;
+  }
+
+  .house-slider__progress {
+    width: 40px;
+  }
+
+  .house-slider__progress-fill {
+    width: 14px;
+  }
+
+  .house-slider__counter--active {
+    font-size: 16px;
+  }
+
+  .house-slider__counter--inactive {
+    font-size: 10px;
+  }
+}

@@ -23,7 +23,6 @@ function createTopbar({ email, address, socialIcons }) {
     </div>';
 }
 
-
 function createNavbar({ logoSrc, navItems, loginText, signupText, activeItem }) {
   var navHTML = navItems
     .map(function (item) {

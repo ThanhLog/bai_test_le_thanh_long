@@ -1,0 +1,169 @@
+.today-sells {
+  margin: 150px 60px;
+}
+
+.today-sells__layout {
+  display: flex;
+  height: fit-content;
+}
+
+.today-sells__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.today-sells__label-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.today-sells__label {
+  font-family: Nunito, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 74px;
+  letter-spacing: -1.5%;
+}
+
+.today-sells__heading {
+  font-family: Nunito, sans-serif;
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 56px;
+  letter-spacing: -1.5%;
+  text-transform: capitalize;
+}
+
+.today-sells__desc {
+  margin: 40px 0;
+  font-family: Nunito, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #899AA2;
+}
+
+.today-sells__list {
+  font-family: Nunito, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  color: #899AA2;
+  padding-left: 20px;
+}
+
+.today-sells__list li {
+  list-style-type: square;
+  color: #FF5A3C;
+}
+
+.today-sells__list li p {
+  color: #899AA2;
+}
+
+.today-sells__gallery {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 15px;
+  height: 500px;
+}
+
+.today-sells__gallery-item--tall {
+  background: #C4C4C4;
+  grid-row: span 2;
+  animation: fadeInRight 0.8s ease-out both;
+}
+
+.today-sells__gallery-item {
+  background: #C4C4C4;
+  animation: fadeInRight 0.8s ease-out both;
+}
+
+.today-sells__gallery-item:nth-child(2) { animation-delay: 0.15s; }
+.today-sells__gallery-item:nth-child(3) { animation-delay: 0.3s; }
+
+@media (max-width: 1024px) {
+  .today-sells {
+    margin: 80px 30px;
+  }
+
+  .today-sells__layout {
+    flex-direction: column;
+  }
+
+  .today-sells__gallery {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 30px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .today-sells {
+    margin: 40px 16px;
+  }
+
+  .today-sells__heading {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  .today-sells__desc {
+    margin: 20px 0;
+    font-size: 15px;
+  }
+
+  .today-sells__list {
+    font-size: 14px;
+  }
+
+  .today-sells__label {
+    font-size: 16px;
+  }
+
+  .today-sells__gallery {
+    height: 280px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .today-sells {
+    margin: 30px 12px;
+  }
+
+  .today-sells__heading {
+    font-size: 26px;
+    line-height: 34px;
+  }
+
+  .today-sells__label-row {
+    gap: 6px;
+  }
+
+  .today-sells__label {
+    font-size: 14px;
+    line-height: 40px;
+  }
+
+  .today-sells__desc {
+    margin: 12px 0;
+    font-size: 14px;
+  }
+
+  .today-sells__list {
+    font-size: 13px;
+    padding-left: 16px;
+  }
+
+  .today-sells__gallery {
+    height: 200px;
+    gap: 8px;
+  }
+}

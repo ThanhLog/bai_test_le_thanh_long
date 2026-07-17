@@ -14,3 +14,10 @@ svg.icon {
 svg.icon#mail-icon, svg.icon#location-icon,svg.icon#twitter-icon  {
   color: #FF5A3C;
 }
+
+@media (max-width: 480px) {
+  i.icon {
+    width: 16px;
+    height: 16px;
+  }
+}
